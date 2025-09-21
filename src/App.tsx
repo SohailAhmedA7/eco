@@ -64,7 +64,7 @@ const WaterCycleGame = () => {
     }
   ];
 
-  const handleStepClick = (stepId, stepIndex) => {
+  const handleStepClick = (stepId: string, stepIndex: number) => {
     if (stepIndex === currentStep) {
       // Correct click - show splash effect
       setAnimationActive(stepId);
@@ -454,7 +454,7 @@ const WaterCycleGame = () => {
         ))}
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes float {
           0%, 100% { transform: translateY(0px); }
           50% { transform: translateY(-10px); }
